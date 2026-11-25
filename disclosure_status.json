@@ -1,14 +1,14 @@
 {
-  "generated_at_jst": "2026-11-24 18:43",
+  "generated_at_jst": "2026-11-25 18:45",
   "days": {
+    "20261125": {
+      "pages": 3,
+      "rows": 204,
+      "matched": 2
+    },
     "20261124": {
       "pages": 3,
-      "rows": 206,
-      "matched": 0
-    },
-    "20261123": {
-      "pages": 1,
-      "rows": 0,
+      "rows": 211,
       "matched": 0
     }
   },
@@ -29,15 +29,15 @@
     "7095",
     "2130",
     "4973",
-    "6929",
     "5195",
-    "9739",
-    "3291",
-    "6644"
+    "6644",
+    "3388",
+    "6804",
+    "1662"
   ],
-  "pdf_texts_saved": 0,
+  "pdf_texts_saved": 1,
   "pdf_texts_failed": 1,
-  "new_rows": 0,
-  "total_rows": 38,
+  "new_rows": 2,
+  "total_rows": 40,
   "codes_watched": 15
 }
