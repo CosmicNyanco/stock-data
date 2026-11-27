@@ -1,15 +1,15 @@
 {
-  "generated_at_jst": "2026-11-26 18:42",
+  "generated_at_jst": "2026-11-27 18:42",
   "days": {
-    "20261126": {
-      "pages": 2,
-      "rows": 196,
+    "20261127": {
+      "pages": 3,
+      "rows": 266,
       "matched": 0
     },
-    "20261125": {
+    "20261126": {
       "pages": 3,
-      "rows": 211,
-      "matched": 2
+      "rows": 203,
+      "matched": 0
     }
   },
   "errors": [
@@ -25,19 +25,11 @@
   ],
   "candidates": [
     "5410",
-    "7820",
-    "7095",
-    "2130",
-    "4973",
-    "5195",
-    "6644",
-    "3388",
-    "1662",
-    "4251"
+    "7095"
   ],
   "pdf_texts_saved": 0,
   "pdf_texts_failed": 1,
   "new_rows": 0,
   "total_rows": 40,
-  "codes_watched": 15
+  "codes_watched": 7
 }
