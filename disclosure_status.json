@@ -1,15 +1,15 @@
 {
-  "generated_at_jst": "2026-12-01 20:01",
+  "generated_at_jst": "2026-12-02 19:57",
   "days": {
+    "20261202": {
+      "pages": 2,
+      "rows": 156,
+      "matched": 0
+    },
     "20261201": {
       "pages": 5,
       "rows": 406,
       "matched": 1
-    },
-    "20261130": {
-      "pages": 3,
-      "rows": 282,
-      "matched": 0
     }
   },
   "errors": [
@@ -31,7 +31,7 @@
   ],
   "pdf_texts_saved": 0,
   "pdf_texts_failed": 1,
-  "new_rows": 1,
+  "new_rows": 0,
   "total_rows": 41,
   "codes_watched": 9
 }
