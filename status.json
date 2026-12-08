@@ -1,11 +1,11 @@
 {
-  "generated_at_jst": "2026-12-08 07:03",
+  "generated_at_jst": "2026-12-09 05:44",
   "last_trade_date": "2026-12-07",
   "holdings_count": 5,
   "watchlist_count": 50,
   "fetch_error_count": 0,
   "watchlist_updated": "2026-11-24T11:36:33+09:00",
-  "watchlist_age_days": 13,
+  "watchlist_age_days": 14,
   "watchlist_stale": false,
   "stale_days_threshold": 30,
   "warnings": []
