@@ -1,19 +1,19 @@
 {
-  "generated_at_jst": "2026-12-19 00:15",
+  "generated_at_jst": "2026-12-22 03:08",
   "days": {
-    "20261218": {
-      "pages": 4,
-      "rows": 367,
-      "matched": 1
+    "20261222": {
+      "pages": 1,
+      "rows": 0,
+      "matched": 0
     },
-    "20261217": {
+    "20261221": {
       "pages": 2,
-      "rows": 186,
+      "rows": 180,
       "matched": 0
     }
   },
   "errors": [
-    "PDF 6157 当社及び当社の子会社の従業員に対する譲渡: cryptography>=3.1 is required for AES algorithm"
+    "PDF 6157 当社及び当社の子会社の従業員に対する譲渡: HTTP Error 404: Not Found"
   ],
   "warnings": [],
   "extra_codes": [
@@ -28,7 +28,7 @@
   ],
   "pdf_texts_saved": 0,
   "pdf_texts_failed": 1,
-  "new_rows": 1,
-  "total_rows": 51,
+  "new_rows": 0,
+  "total_rows": 37,
   "codes_watched": 6
 }

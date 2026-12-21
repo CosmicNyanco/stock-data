@@ -1,12 +1,14 @@
 {
-  "generated_at_jst": "2026-12-19 00:14",
-  "last_trade_date": "2026-12-17",
+  "generated_at_jst": "2026-12-22 03:07",
+  "last_trade_date": "2026-12-18",
   "holdings_count": 5,
   "watchlist_count": 50,
   "fetch_error_count": 0,
   "watchlist_updated": "2026-11-24T11:36:33+09:00",
-  "watchlist_age_days": 24,
+  "watchlist_age_days": 27,
   "watchlist_stale": false,
   "stale_days_threshold": 30,
-  "warnings": []
+  "warnings": [
+    "最新の株価日付が2026-12-18です。休場が続いているか、データが古い可能性があります。"
+  ]
 }
