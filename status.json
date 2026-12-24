@@ -1,12 +1,14 @@
 {
-  "generated_at_jst": "2026-12-24 00:56",
-  "last_trade_date": "2026-12-22",
+  "generated_at_jst": "2026-12-25 00:51",
+  "last_trade_date": "2026-12-23",
   "holdings_count": 5,
   "watchlist_count": 50,
   "fetch_error_count": 0,
   "watchlist_updated": "2026-11-24T11:36:33+09:00",
-  "watchlist_age_days": 29,
-  "watchlist_stale": false,
+  "watchlist_age_days": 30,
+  "watchlist_stale": true,
   "stale_days_threshold": 30,
-  "warnings": []
+  "warnings": [
+    "監視銘柄リストが30日間更新されていません(目安: 30日)。SBIでスクリーニングし直してください。"
+  ]
 }
