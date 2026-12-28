@@ -1,20 +1,18 @@
 {
-  "generated_at_jst": "2026-12-26 00:56",
+  "generated_at_jst": "2026-12-29 04:21",
   "days": {
-    "20261225": {
-      "pages": 4,
-      "rows": 348,
+    "20261229": {
+      "pages": 1,
+      "rows": 0,
       "matched": 0
     },
-    "20261224": {
-      "pages": 3,
-      "rows": 272,
+    "20261228": {
+      "pages": 2,
+      "rows": 156,
       "matched": 0
     }
   },
-  "errors": [
-    "PDF 6157 当社及び当社の子会社の従業員に対する譲渡: HTTP Error 404: Not Found"
-  ],
+  "errors": [],
   "warnings": [],
   "extra_codes": [
     "1885",
@@ -25,8 +23,8 @@
   ],
   "candidates": [],
   "pdf_texts_saved": 0,
-  "pdf_texts_failed": 1,
+  "pdf_texts_failed": 0,
   "new_rows": 0,
-  "total_rows": 27,
+  "total_rows": 13,
   "codes_watched": 5
 }
