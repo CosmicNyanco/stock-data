@@ -1,15 +1,14 @@
 {
-  "generated_at_jst": "2026-12-29 04:20",
-  "last_trade_date": "2026-12-25",
+  "generated_at_jst": "2026-12-30 01:42",
+  "last_trade_date": "2026-12-28",
   "holdings_count": 5,
   "watchlist_count": 50,
   "fetch_error_count": 0,
   "watchlist_updated": "2026-11-24T11:36:33+09:00",
-  "watchlist_age_days": 34,
+  "watchlist_age_days": 35,
   "watchlist_stale": true,
   "stale_days_threshold": 30,
   "warnings": [
-    "監視銘柄リストが34日間更新されていません(目安: 30日)。SBIでスクリーニングし直してください。",
-    "最新の株価日付が2026-12-25です。休場が続いているか、データが古い可能性があります。"
+    "監視銘柄リストが35日間更新されていません(目安: 30日)。SBIでスクリーニングし直してください。"
   ]
 }
